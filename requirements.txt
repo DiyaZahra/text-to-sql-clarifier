@@ -1,0 +1,4 @@
+google-genai
+mysql-connector-python
+pydantic
+python-dotenv
